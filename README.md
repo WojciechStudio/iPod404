@@ -1,27 +1,40 @@
 # 🎧 iPod in Browser
 
-The original **iPod Classic 1st generation** recreated directly in your web browser — accessible to everyone, with no installation required.
-
-### 👉 [Launch iPod in Browser](TUTAJ-WKLEJ-LINK)
+The original **iPod Classic 1st generation** recreated directly in your web browser — accessible to everyone, no installation required.
 
 ---
 
-## ✨ Features
-- **Classic 1st Gen Experience:** Authentic iPod Classic design and nostalgic interface running right in your browser.
-- **Upload Your Own Music:** Sync and play your own local audio files directly inside the web player.
-- **Interactive Earphones & Jack:** Complete with left/right earphones and a plug-in 3.5mm jack for the full retro feel.
-- **Built-in Help & Sync:** Integrated sync interface and helpful tips to get you started fast.
-- **Accessible Anywhere:** Free to use straight from your web browser.
+## 📸 Preview
 
-## 🛠️ Built with
-- **HTML5**
-- **CSS3**
-- **JavaScript (ES Modules)**
+<p align="center">
+  <img src="images/<img width="893" height="878" alt="Zrzut ekranu 2026-12-26 o 12 20 10" src="https://github.com/user-attachments/assets/dd29c8ff-f05c-42ab-8496-985e193c4234" />
+" alt="iPod Classic 1st gen main screen" width="600"><br>
+  <em>Classic 1st gen iPod interface recreated directly in the browser.</em>
+</p>
 
-## 🚀 Getting Started
-1. Click the **Launch iPod in Browser** link above.
-2. Upload your own music files using the sync feature.
-3. Plug in the earphones and enjoy the classic 2001 vibe!
+<br>
+
+<p align="center">
+  <img src="images/screen2.png" alt="Interactive earphones and jack" width="600"><br>
+  <em>Interactive earphones and 3.5mm jack plug-in experience.</em>
+</p>
+
+<br>
+
+<p align="center">
+  <img src="images/screen3.png" alt="Music sync and upload" width="600"><br>
+  <em>Built-in sync menu allowing you to upload and play your own music files.</em>
+</p>
+
+---
+
+## 🚀 Launch
+
+Ready to try it out? Click the link below to open the project:
+
+### 👉 [Open iPod in Browser](TUTAJ-WKLEJ-LINK)
+
+---
 
 ## 👤 Author
 Created by **Wojciech Skowroński** — building web projects mostly with HTML & CSS for 2 years.
