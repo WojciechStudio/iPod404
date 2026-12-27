@@ -55,6 +55,7 @@ To go beyond the bare original from the 404 page, I added a few signature hardwa
 * **Wired Headphones** – bringing back the classic white wired silhouette so the player actually looks ready to listen to.
 * **FireWire Cable** – a nod to the early iPod generations, when syncing and charging meant clicking in a chunky FireWire connector instead of grabbing any random USB cable.
 * **Hold Switch** – one of the most iconic tiny pieces of hardware Apple ever put on a pocket gadget: the physical lock switch that kept you from skipping tracks by accident.
+* **Adding Your Own Music** – upload and play your own tracks directly on the iPod.
 
 ---
 
@@ -70,7 +71,6 @@ To go beyond the bare original from the 404 page, I added a few signature hardwa
 
 <div align="center">
 
-<img src="image/coming-soon.png" alt="Coming Soon" width="80%">
 
 <h3>Link coming soon!</h3>
 
