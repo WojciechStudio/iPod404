@@ -1,4 +1,4 @@
-![iPod404 Banner](images/hero.png)
+![iPod404 Banner](image/hero.png)
 
 # iPod404
 
@@ -6,7 +6,7 @@ A project I started recently: I took the iPod from the original Apple Music 404 
 
 ---
 
-![The Story Behind iPod404](images/story.png)
+![The Story Behind iPod404](image/story.png)
 
 ## Why I Made This
 
@@ -20,11 +20,11 @@ So I pulled it from the page, started digging into how it was put together, and 
 
 | Light Version | Dark Version |
 | :---: | :---: |
-| ![Light Version](images/light-mode.png) | ![Dark Version](images/dark-mode.png) |
+| ![Light Version](image/light-mode.png) | ![Dark Version](image/dark-mode.png) |
 
 ---
 
-![Added Hardware Details](images/details.png)
+![Added Hardware Details](image/details.png)
 
 ## What I Added
 
@@ -36,15 +36,15 @@ To go beyond the bare original, I added a few signature hardware touches around 
 
 ---
 
-![6 Screenshots Showcase](images/screenshots.png)
+![6 Screenshots Showcase](image/screenshots.png)
 
 ## Screenshots
 
-1. *[images/1.png]*
-2. *[images/2.png]*
-3. *[images/3.png]*
-4. *[images/4.png]*
-5. *[images/5.png]*
+1. (images/1.png)
+2. (images/2.png)
+3. (images/3.png)
+4. (images/4.png)
+5. (images/5.png)
 
 ---
 
