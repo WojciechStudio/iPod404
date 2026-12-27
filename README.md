@@ -1,52 +1,53 @@
-# 🎧 iPod in Browser
+![iPod404 Banner](images/hero.png)
 
-The original **iPod Classic 1st Generation** recreated directly in your web browser. Experience the iconic iPod interface without installing anything.
+# iPod404
 
----
-
-## 📸 Preview
-
-\<p align="center">
-&#x20; \<img src="[https://github.com/user-attachments/assets/dd29c8ff-f05c-42ab-8496-985e193c4234](https://github.com/user-attachments/assets/dd29c8ff-f05c-42ab-8496-985e193c4234)" alt="iPod Classic main screen" width="600">
-&#x20; \<br>
-&#x20; \<em>Classic 1st generation iPod interface recreated in the browser.\</em>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="images/screen2.png" alt="Interactive earphones and headphone jack" width="600">
-&#x20; \<br>
-&#x20; \<em>Interactive earphones and 3.5mm headphone jack experience.\</em>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="images/screen3.png" alt="Music sync and upload" width="600">
-&#x20; \<br>
-&#x20; \<em>Built-in music sync menu allowing you to upload and play your own music files.\</em>
-\</p>
+A project I started recently: I took the iPod from the original Apple Music 404 page and started modding it to take it further and bring back more of that classic hardware vibe.
 
 ---
 
-## 🚀 Launch
+![The Story Behind iPod404](images/story.png)
 
-Ready to try it out?
+## Why I Made This
 
-\<p align="center">   \<a href="TUTAJ-WKLEJ-LINK">     \<strong>🎵 OPEN IPOD IN BROWSER\</strong>   \</a> \</p>
+Stumbling across an old-school iPod tucked away on a 404 page felt way too cool to leave sitting there as just a quick Easter egg. It brought back that nostalgia for the era when tech felt tactile, physical, and genuinely fun to tinker with—not just another flat glass rectangle.
 
----
-
-## ✨ Features
-
-- 🎵 Classic iPod interface
-- 🎧 Interactive headphone experience
-- 📂 Music upload functionality
-- 🔄 Built-in music synchronization menu
-- 🌐 Runs directly in your browser
-- 💻 No installation required
+So I pulled it from the page, started digging into how it was put together, and decided to mod it into something fuller: keeping the spirit of the original intact while adding the little physical details that actually make a classic iPod feel real.
 
 ---
 
-## 👤 Author
+## Light & Dark Versions
 
-Created by **Wojciech Skowroński**.
+| Light Version | Dark Version |
+| :---: | :---: |
+| ![Light Version](images/light-mode.png) | ![Dark Version](images/dark-mode.png) |
 
-Building web projects primarily with HTML & CSS for 2 years.
+---
+
+![Added Hardware Details](images/details.png)
+
+## What I Added
+
+To go beyond the bare original, I added a few signature hardware touches around the iPod:
+
+* **Headphones** – bringing back the classic wired look.
+* **FireWire Cable** – a nod to how the early generations originally connected and charged.
+* **Hold Switch** – the iconic physical lock switch.
+
+---
+
+![6 Screenshots Showcase](images/screenshots.png)
+
+## Screenshots
+
+1. *[images/1.png]*
+2. *[images/2.png]*
+3. *[images/3.png]*
+4. *[images/4.png]*
+5. *[images/5.png]*
+
+---
+
+![Coming Soon](images/coming-soon.png)
+
+### Link coming soon!
