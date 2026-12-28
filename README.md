@@ -55,7 +55,7 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 
 **CURRENT VERSION**
 
-# v0.28
+# v0.33
 
 </font>
 
@@ -64,7 +64,7 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 <tr>
 <td bgcolor="#DCE6F4" align="center">
 
-**Screen Update**
+**The final version before release.**
 
 <sub>LATEST UPDATE · 26.12.2026</sub>
 
