@@ -76,9 +76,9 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 ==================================
 EDIT YOUR STATUS HERE:
 
-VERSION: v0.26
-MESSAGE: Grafika odświeżona
-DATE: 2026
+VERSION: v0.28
+MESSAGE: Screen Udpate
+DATE: 26.12.2026
 
 ==================================
 -->
