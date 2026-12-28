@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
-<h1>iPod404</h1>
+# iPod404
 
-<p><strong>Bringing Apple Music’s hidden 404 Easter egg back to life as a classic, tactile hardware experience.</strong></p>
+**Bringing Apple Music’s hidden 404 Easter egg back to life as a classic, tactile hardware experience.**
 
-<p>A passion project I started recently: I took the iPod tucked away on the original Apple Music 404 error page and started modding it—pushing it past a simple error-page joke to capture the look, feel, and small physical details of the era when music players actually felt real.</p>
+A passion project I started recently: I took the iPod tucked away on the original Apple Music 404 error page and started modding it—pushing it past a simple error-page joke to capture the look, feel, and small physical details of the era when music players actually felt real.
 
 <br>
 
@@ -33,6 +33,55 @@ There’s a reason people still feel pulled toward classic iPods decades later. 
 When I spotted the iPod tucked away on Apple Music’s 404 page, it felt way too cool to leave buried somewhere nobody ever means to visit. Out of curiosity—and a healthy dose of nostalgia for classic Apple industrial design—I pulled the original piece from the page and started poking around to see how it was put together.
 
 One tweak quickly turned into another. What started as a simple *"what if I mod this a little?"* experiment turned into a full-on restoration and expansion project. I didn’t want to modernize it beyond recognition or cover it in unnecessary clutter. I wanted to double down on what made early Apple hardware unforgettable: crisp light and dark presentations, unmistakable accessories, and the tiny physical details that make you feel like you could actually pick it up off the screen.
+
+---
+
+## Current Version
+
+<!-- EDIT ONLY THE VALUES BELOW TO UPDATE YOUR STATUS -->
+
+<table align="center" width="100%">
+<tr>
+<td bgcolor="#DCE6F4" align="center">
+
+**iPod404 · SYSTEM STATUS**
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#777C86" align="center">
+
+<font color="#FFFFFF">
+
+**CURRENT VERSION**
+
+# v0.26
+
+</font>
+
+</td>
+</tr>
+<tr>
+<td bgcolor="#DCE6F4" align="center">
+
+**Grafika odświeżona**
+
+<sub>LATEST UPDATE · 2026</sub>
+
+</td>
+</tr>
+</table>
+
+<!--
+==================================
+EDIT YOUR STATUS HERE:
+
+VERSION: v0.26
+MESSAGE: Grafika odświeżona
+DATE: 2026
+
+==================================
+-->
 
 ---
 
@@ -71,7 +120,6 @@ To go beyond the bare original from the 404 page, I added a few signature hardwa
 
 <div align="center">
 
-
-<h3>Link coming soon!</h3>
+### Link coming soon!
 
 </div>
