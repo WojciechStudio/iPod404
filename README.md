@@ -38,13 +38,13 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 
 ## 🏆 The Best iPod404 Video
 
-<!-- Paste your video here -->
+[Watch the best iPod404 video](./reklama2.mp4)
 
 ## 🎬 Official Advertisement
 
 Discover iPod404 – a nostalgic music player experience inspired by Apple Music.
 
-<!-- Paste your advertisement video here -->
+[Watch the Official Advertisement](./iPod404_promo_v2.mp4)
 
 ---
 
