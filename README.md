@@ -55,7 +55,7 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 
 **CURRENT VERSION**
 
-# v0.33
+# v0.35
 
 </font>
 
@@ -64,9 +64,9 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 <tr>
 <td bgcolor="#DCE6F4" align="center">
 
-**The final version before release.**
+**iPod404 is now officially released!**
 
-<sub>LATEST UPDATE · 26.12.2026</sub>
+<sub>LATEST UPDATE · 29.12.2026</sub>
 
 </td>
 </tr>
@@ -120,6 +120,6 @@ To go beyond the bare original from the 404 page, I added a few signature hardwa
 
 <div align="center">
 
-### Link coming soon!
+### [Visit the official website](https://www.ipod404.w8a.pl)
 
 </div>
