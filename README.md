@@ -120,6 +120,6 @@ To go beyond the bare original from the 404 page, I added a few signature hardwa
 
 <div align="center">
 
-### [Visit the official website](https://www.ipod404.w8a.pl)
+### [Visit the official website](https://ipod404.w8a.pl)
 
 </div>
