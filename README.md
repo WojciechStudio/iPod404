@@ -36,64 +36,27 @@ One tweak quickly turned into another. What started as a simple *"what if I mod 
 
 ---
 
-## 🏆 The Best iPod404 Video
+Current Version
+<table align="center" width="100%"> <tr><td bgcolor="#DCE6F4" align="center"><b>iPod404 · SYSTEM STATUS</b></td></tr> <tr><td bgcolor="#777C86" align="center"><font color="#FFFFFF"><b>CURRENT VERSION</b>
+v0.38.5
 
-[Watch the best iPod404 video](filmy/reklama2.mp4)
+</font></td></tr>
 
-## 🎬 Official Advertisement
+<tr><td bgcolor="#DCE6F4" align="center"><b>Interactive tutorial is here!</b><br><sub>LATEST UPDATE · 02.01.2027</sub></td></tr> </table>
+What’s New in v0.38.5
+Interactive tutorial – five short parts with an English voice, subtitles, glowing targets and arrows that show every move. You can go back or skip.
+Completion certificate – finish the tutorial, add your name and save your certificate.
+Built-in free track – 2000s Alternative Rock (Instrumental) by vjgalaxy.
+User Guide – an iPod404 booklet with a labelled picture and simple diagrams.
+Help bubbles and languages – tap ? for labels; English or your browser language (more languages in Chrome).
+Music window – add files or whole folders, make playlists and sync.
+Visitor counter.
+📱 TikTok
+<!-- TIKTOK: wklej linki poniżej -->
 
-Discover iPod404 – a nostalgic music player experience inspired by Apple Music.
+https://www.tiktok.com/@techbreadtiktok/video/7724364459120119043
 
-[Watch the Official Advertisement](filmy/iPod404_promo_v2.mp4)
-
----
-
-## Current Version
-
-<!-- EDIT ONLY THE VALUES BELOW TO UPDATE YOUR STATUS -->
-
-<table align="center" width="100%">
-<tr>
-<td bgcolor="#DCE6F4" align="center">
-
-**iPod404 · SYSTEM STATUS**
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#777C86" align="center">
-
-<font color="#FFFFFF">
-
-**CURRENT VERSION**
-
-# v0.35
-
-</font>
-
-</td>
-</tr>
-<tr>
-<td bgcolor="#DCE6F4" align="center">
-
-**iPod404 is now officially released!**
-
-<sub>LATEST UPDATE · 29.12.2026</sub>
-
-</td>
-</tr>
-</table>
-
-<!--
-==================================
-EDIT YOUR STATUS HERE:
-
-VERSION: v0.28
-MESSAGE: Screen Udpate
-DATE: 26.12.2026
-
-==================================
--->
+https://www.tiktok.com/@techbreadtiktok/video/7725044084057885974
 
 ---
 
